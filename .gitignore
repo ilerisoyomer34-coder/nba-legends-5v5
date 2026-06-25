@@ -1,0 +1,42 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/[Aa]ssets/AssetStoreTools*
+/WebBuild/
+
+# Visual Studio / Rider önbellekleri
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity oluşturduğu dosyalar
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# Geçici build/log dosyaları
+build_log*.txt
+smoke_log*.txt
+
+.DS_Store

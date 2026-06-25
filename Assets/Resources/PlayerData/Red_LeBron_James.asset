@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cde56865140434a7c9b2a30a7e87730c, type: 3}
+  m_Name: Red_LeBron_James
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerData
+  legendName: LeBron James
+  jerseyNumber: 6
+  position: 2
+  team: 0
+  heightMeters: 2.06
+  weightKg: 113
+  speed: 85
+  shooting: 84
+  defense: 86
+  rebounding: 88
+  athleticism: 96
+  signatureTrait: 2
